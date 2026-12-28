@@ -588,7 +588,7 @@ mode    = inlet_mode;
 if (inlet_line1 != NULL) {
     int i = 0;
 
-    while (i < TEXT_LINELENGTH & inlet_line1[i] != '\0') {
+    while (i < TEXT_LINELENGTH && inlet_line1[i] != '\0') {
         text[i] = inlet_line1[i];
         i++;
     }
@@ -603,7 +603,7 @@ if (mode == 0) {
     if (inlet_line2 != NULL) {
         int i = 0;
 
-        while (i < TEXT_LINELENGTH & inlet_line2[i] != '\0') {
+        while (i < TEXT_LINELENGTH && inlet_line2[i] != '\0') {
             text[i + TEXT_LINELENGTH] = inlet_line2[i];
             i++;
         }
@@ -617,7 +617,7 @@ if (mode == 0) {
     if (inlet_line3 != NULL) {
         int i = 0;
 
-        while (i < TEXT_LINELENGTH & inlet_line3[i] != '\0') {
+        while (i < TEXT_LINELENGTH && inlet_line3[i] != '\0') {
             text[i + 2 * TEXT_LINELENGTH] = inlet_line3[i];
             i++;
         }
@@ -631,7 +631,7 @@ if (mode == 0) {
     if (inlet_line4 != NULL) {
         int i = 0;
 
-        while (i < TEXT_LINELENGTH & inlet_line4[i] != '\0') {
+        while (i < TEXT_LINELENGTH && inlet_line4[i] != '\0') {
             text[i + 3 * TEXT_LINELENGTH] = inlet_line4[i];
             i++;
         }
